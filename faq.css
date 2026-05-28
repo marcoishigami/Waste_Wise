@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(lightgreen, white);
+}
+
+.page-shell {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.faq-hero {
+  text-align: center;
+  background-color: #f3fff3;
+  border: 1px solid #b7e4b7;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.faq-hero h1 {
+  margin: 0 0 10px 0;
+  color: darkgreen;
+  font-size: 32px;
+}
+
+.faq-hero p {
+  margin: 0;
+  color: #444;
+  line-height: 1.5;
+}
+
+.faq-container {
+  margin-top: 20px;
+}
+
+details {
+  background-color: #ffffff;
+  border: 1px solid #cdeccd;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 12px 15px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: darkgreen;
+}
+
+.faq-answer {
+  margin-top: 10px;
+  background-color: #eaffea;
+  border-left: 4px solid green;
+  padding: 12px;
+  border-radius: 8px;
+  color: #333;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .page-shell {
+    width: 92%;
+    padding: 15px;
+  }
+
+  .faq-hero h1 {
+    font-size: 26px;
+  }
+}
+
+    .next-button {
+      background-color: #28a745; /* green */
+      color: white;
+      padding: 12px 24px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .next-button:hover {
+      background-color: #218838; /* darker green */
+      transform: scale(1.05); /* slight zoom */
+    }
+ 

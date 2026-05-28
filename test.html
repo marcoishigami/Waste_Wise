@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(lightgreen, white);
+}
+
+.page-shell {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  background-color: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.faq-hero {
+  text-align: center;
+  background-color: #f3fff3;
+  border: 1px solid #b7e4b7;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.faq-hero h1 {
+  margin: 0 0 10px 0;
+  color: darkgreen;
+  font-size: 32px;
+}
+
+.faq-hero p {
+  margin: 0;
+  color: #444;
+  line-height: 1.5;
+}
+
+.faq-container {
+  margin-top: 20px;
+}
+
+details {
+  background-color: #ffffff;
+  border: 1px solid #cdeccd;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 12px 15px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: darkgreen;
+}
+
+.faq-answer {
+  margin-top: 10px;
+  background-color: #eaffea;
+  border-left: 4px solid green;
+  padding: 12px;
+  border-radius: 8px;
+  color: #333;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .page-shell {
+    width: 92%;
+    padding: 15px;
+  }
+
+  .faq-hero h1 {
+    font-size: 26px;
+  }
+}
+    </style>
+        
+</head>
+<body>
+     <main class="page-shell">
+    <header class="faq-hero">
+      <h1>Frequnetly Asked Question</h1>
+      <p>
+        Easy answers about trash, recycling, and simple ways to keep our place clean.
+      </p>
+    </header>
+
+    <section class="faq-container">
+      <details>
+        <summary>Q1: What is waste management?</summary>
+        <div class="faq-answer">A: It means picking up trash and throwing it away in a safe way.</div>
+      </details>
+
+      <details>
+        <summary>Q2: Why recycle paper?</summary>
+        <div class="faq-answer">A: Recycling paper saves trees and makes less trash.</div>
+      </details>
+
+      <details>
+        <summary>Q3: How can I reduce plastic use?</summary>
+        <div class="faq-answer">A: Use bags and bottles again, and try not to use plastic one time only.</div>
+      </details>
+
+      <details>
+        <summary>Q4: Can glass be recycled many times?</summary>
+        <div class="faq-answer">A: Yes, glass can be recycled many times and still be good.</div>
+      </details>
+
+      <details>
+        <summary>Q5: What happens to food waste?</summary>
+        <div class="faq-answer">A: It rots and can make gas that is bad for the air.</div>
+      </details>
+
+      <details>
+        <summary>Q6: What are "other" wastes?</summary>
+        <div class="faq-answer">A: Things like cloth, rubber, and mixed trash that often get thrown away.</div>
+      </details>
+
+      <details>
+        <summary>Q7: How does recycling help us?</summary>
+        <div class="faq-answer">A: It helps make less pollution, saves energy, and helps nature.</div>
+      </details>
+
+      <details>
+        <summary>Q8: What can people do to make less waste?</summary>
+        <div class="faq-answer">A: People can let food scraps rot into plant food, buy things with less wrapping, and recycle more.</div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
